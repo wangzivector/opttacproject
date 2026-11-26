@@ -95,14 +95,15 @@
           <!-- Item 1 -->
           <h4 style="margin-top:20px; margin-bottom:20px; color:#717980;"><b>1. Design platform</b></h4>
           <div class="row justify-content-center" style="align-items:center; display:flex;">
-            <img src="images/pcba-project-page.jpg" alt="PCBA" class="img-responsive graph" width="50%"/>
+            <img src="images/PCBA-Project.png" alt="PCBA" class="img-responsive graph" width="80%"/>
           </div>
-          
+          <br>
           <p class="text-justify" style="font-size:1.2rem; line-height: 1.6;">
             The project adopts <a href="https://easyeda.com/">EasyEDA</a> as the tool for designing PCBA, which offers convenient editable access 
             to open-sourced materials and direct ordering conversion.
-            With <a href="https://oshwhub.com/">[our released project]</a>, you can online review, download, and edit our PCB design, or convert it to other software formats (like <a href="https://prodocs.easyeda.com/en/import-export/export-altium-designer/">Altium Designer and KiCad</a>)
-            for customized modification, or export manufacturing files (i.e., <a href="https://prodocs.easyeda.com/en/pcb/export-pcb-fabrication-file-gerber/" >Gerber, CPL, and BOM</a>) to preferred PCBA manufacturers. 
+            With <ins><b><a href="https://oshwhub.com/wangzile_1998/project_mgsdzdhj?jspm=hub.cg.nr.gc&jlc_vid=FFkNAgFSElFcUwZWQ1MPBAZfQgBdVl1SQFMMX1BXR1QxVlNfQlZeVlRURVFXUjsOAxUeFF5JWA4dDxMOAgNABAsLWBYPCQMcHg0LOFVfTllBFxYJHQQNEzsLEBIKHQAOHU4LAw0SKAkaExQVTU5BCBcOAAkbBUoFGAxRDQlbHxQMSQYBFA%3D%3D">[the released PCBA project]</a></b></ins>, 
+            you can online review, download, and edit our PCB design, or convert it to other software formats
+            for customized modification (like <a href="https://prodocs.easyeda.com/en/import-export/export-altium-designer/">Altium Designer and KiCad</a>), or export manufacturing files (i.e., <a href="https://prodocs.easyeda.com/en/pcb/export-pcb-fabrication-file-gerber/" >Gerber, CPL, and BOM</a>) to preferred PCBA manufacturers. 
             <!-- The three parts include  <em style="color: rgb(74, 145, 179);">1-main mold, 2-mold plunger, and 3-mold cover</em>, 
             which are available at <a href="https://github.com/wangzivector/OptTac_Manufacture/tree/main/CAD_OptPad_Mold">CAD_OptPad_Mold</a>. -->
           </p>
@@ -113,13 +114,36 @@
           <!-- <div class="row justify-content-center" style="align-items:center; display:flex;">
             <img src="images/three-pcba.jpg" alt="PCBA" class="img-responsive graph" width="50%"/>
           </div> -->
-         <p class="text-justify" style="font-size:1.2rem; line-height: 1.6;">
-            The core design of OptTac includes: 
-            <br>1-flexible PCB of OptPad: 
-            <br>2-  
+          <p class="text-justify" style="font-size:1.2rem; line-height: 1.6;">
+            This OptTac PCBA project includes three boards.
+            <br><b>[1] tactile-matrix FPCB</b>, as the flexible circuit of OptPads:
+            <div class="row justify-content-center" style="align-items:center; display:flex;">
+              <img src="images/electronic_device_e.png" alt="PCBA" class="img-responsive graph" width="60%"/>
+            </div> 
           </p>
 
+          <p class="text-justify" style="font-size:1.2rem; line-height: 1.6;">
+            <br><b>[2] tactile-connect PCB</b>, connecting Type-C USB and multiple OptPads:
+            <div class="row justify-content-center" style="align-items:center; display:flex;">
+              <img src="images/3D_tactile-connect_e.png" alt="PCBA" class="img-responsive graph" width="30%"/>
+            </div>
+          </p>
 
+          <p class="text-justify" style="font-size:1.2rem; line-height: 1.6;">
+            <br><b>[3] joint-connect PCB (optional)</b>, extended board for reading joint encoders of UMI hand glove:
+            <div class="row justify-content-center" style="align-items:center; display:flex;">
+              <img src="images/3D_joint-connect_e.png" alt="PCBA" class="img-responsive graph" width="30%"/>
+            </div>
+          </p>
+
+          <hr style="opacity: 0.4; border: 0; border-top: 2px  dashed #cdcbcf; width: 65%; margin-top:30px; margin-bottom:30px">
+          <!-- Item 2 -->
+          <h4 style="margin-top:20px; margin-bottom:20px; color:#717980;"><b>3. PCBA guidance</b></h4>
+          <p class="text-justify" style="font-size:1.2rem; line-height: 1.6;">
+            <b>IC soldering notes</b>
+            <br>We encourage engineers manually solder rigid boards [2] and [3] to cut the cost. 
+            <br>But the FPCB [1] must use the commercial IC assembly services for LED-PD positioning accuracy.
+          </p>
         </div>
       </div>
     </div>
